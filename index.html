@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Father Picture Gallery - 물과 나무의 표면</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="main-title">Father Picture Gallery</h1>
+            <p class="subtitle">물과 나무의 표면 - 종합 사진 분석 갤러리 (77장)</p>
+        </div>
+    </header>
+
+    <!-- 검색 및 필터링 섹션 -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-controls">
+                <div class="search-group">
+                    <input type="text" id="searchInput" class="search-input" placeholder="제목, 캡션, 분석 내용 검색...">
+                    <button id="clearSearch" class="clear-btn" title="검색 초기화">✕</button>
+                </div>
+                
+                <div class="filter-group">
+                    <select id="scoreFilter" class="filter-select">
+                        <option value="all">전체 점수</option>
+                        <option value="high">80점 이상 (추천)</option>
+                        <option value="medium">60-79점 (검토)</option>
+                        <option value="low">60점 미만 (비추천)</option>
+                    </select>
+                    
+                    <select id="typeFilter" class="filter-select">
+                        <option value="all">전체 타입</option>
+                        <option value="4W2B">4W2B 시리즈</option>
+                        <option value="C1A">C1A 시리즈</option>
+                        <option value="DSC">DSC 시리즈</option>
+                        <option value="IMG">IMG 시리즈</option>
+                        <option value="MG">MG 시리즈</option>
+                    </select>
+                    
+                    <select id="sortFilter" class="filter-select">
+                        <option value="default">기본 순서</option>
+                        <option value="score-high">점수 높은 순</option>
+                        <option value="score-low">점수 낮은 순</option>
+                        <option value="name-asc">파일명 오름차순</option>
+                        <option value="name-desc">파일명 내림차순</option>
+                    </select>
+                </div>
+                
+                <div class="filter-actions">
+                    <button id="resetFilters" class="reset-btn">전체 초기화</button>
+                    <div class="result-count">
+                        <span id="resultCount">77</span>개 결과
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- 갤러리 아이템들이 여기에 동적으로 로드됩니다 -->
+            </div>
+        </div>
+    </main>
+
+    <!-- 상세 보기 모달 -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <div class="modal-grid">
+                <div class="modal-image-section">
+                    <img src="" alt="" id="modalImage" class="modal-img">
+                    <div class="image-meta">
+                        <h3 id="modalTitle"></h3>
+                        <p id="modalCaption"></p>
+                    </div>
+                </div>
+                <div class="modal-content-section">
+                    <div class="analysis-content">
+                        <div class="score-section">
+                            <h4>평가 점수</h4>
+                            <div class="score-grid" id="scoreGrid"></div>
+                            <div class="total-score">
+                                <span class="score-label">총점</span>
+                                <span class="score-value" id="totalScore"></span>
+                                <span class="verdict" id="verdict"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="evidence-section">
+                            <h4>분석 내용</h4>
+                            <div class="evidence-tabs">
+                                <button class="tab-btn active" data-tab="subject">주제</button>
+                                <button class="tab-btn" data-tab="visual">시각언어</button>
+                                <button class="tab-btn" data-tab="expression">표현력</button>
+                                <button class="tab-btn" data-tab="modern">현대성</button>
+                                <button class="tab-btn" data-tab="truth">표면의진실</button>
+                            </div>
+                            <div class="evidence-content" id="evidenceContent"></div>
+                        </div>
+
+                        <div class="ps-actions-section">
+                            <h4>포토샵 보정 가이드</h4>
+                            <div class="ps-tabs">
+                                <button class="ps-tab-btn active" data-ps-tab="global">전역 보정</button>
+                                <button class="ps-tab-btn" data-ps-tab="local">지역 보정</button>
+                            </div>
+                            <div class="ps-content" id="psContent"></div>
+                        </div>
+
+                        <div class="photographer-todo-section">
+                            <h4>사진가 개선 사항</h4>
+                            <ul id="photographerTodo"></ul>
+                        </div>
+
+                        <div class="competition-flags-section">
+                            <h4>공모전 주의사항</h4>
+                            <ul id="competitionFlags"></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Father Picture Gallery. 사진 분석 프로젝트</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Large files
+result_77_async_original.json
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
