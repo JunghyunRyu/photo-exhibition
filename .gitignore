@@ -5,7 +5,6 @@ __pycache__/
 *.pyc
 
 # Large files
-result_77_async_original.json
 *.log
 
 # OS generated files
