@@ -1,0 +1,54 @@
+{
+  "portfolio": {
+    "sequences": [
+      {
+        "file": "C1A_20240101_001.jpg",
+        "title_kr": "경계의 파동",
+        "title_en": "Rippling Boundary",
+        "caption_kr": "나무와 흔들리는 수면이 만들어낸 진실과 환상의 경계.",
+        "scores": {
+          "주제": 17,
+          "시각언어": 17,
+          "표현력": 16,
+          "현대성": 15,
+          "표면의진실": 16,
+          "total": 81
+        },
+        "verdict": "검토(80–87)"
+      },
+      {
+        "file": "DSC_20240101_001.jpg",
+        "title_kr": "파동의 경계, 실루엣의 진실",
+        "title_en": "The Edge of Ripples, Truth in Silhouette",
+        "caption_kr": "물결 위에 반사된 나무 실루엣이 표면의 진실을 재구성한다.",
+        "scores": {
+          "주제": 18,
+          "시각언어": 19,
+          "표현력": 18,
+          "현대성": 18,
+          "표면의진실": 18,
+          "total": 91
+        },
+        "verdict": "추천(≥88)"
+      },
+      {
+        "file": "DSC_20240101_002.jpg",
+        "title_kr": "경계의 상(像)",
+        "title_en": "Phase of the Boundary",
+        "caption_kr": "얼음, 물, 나뭇가지가 교차하며 표면과 진실의 경계가 드러난다.",
+        "scores": {
+          "주제": 17,
+          "시각언어": 17,
+          "표현력": 16,
+          "현대성": 17,
+          "표면의진실": 17,
+          "total": 84
+        },
+        "verdict": "검토(80–87)"
+      }
+    ],
+    "artist_statement_kr": "",
+    "curatorial_text_kr": "",
+    "market_set_kr": []
+  }
+}

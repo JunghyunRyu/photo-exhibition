@@ -8,7 +8,7 @@ def rename_77_images():
     # 파일명 매핑 테이블
     file_mapping = {}
     
-    # 모든 jpg 파일을 가져와서 정렬 (hwp 파일 제외)
+    # 모든 jpg 파일을 가져와서 정렬
     jpg_files = sorted([f for f in image_path.glob("*.jpg")])
     
     print(f"=== 총 {len(jpg_files)}개의 파일을 처리합니다 ===")
@@ -25,14 +25,14 @@ def rename_77_images():
         extension = file_path.suffix
         new_name = ""
         
-        # 카메라 타입별 분류
-        if original_name.startswith("IMG_"):
+        # 카메라 타입별 분류 (언더스코어로 시작하는 파일명 처리)
+        if original_name.startswith("_IMG_"):
             new_name = f"IMG_20240101_{img_counter:03d}{extension}"
             img_counter += 1
-        elif original_name.startswith("_DSC") or original_name.startswith("1-_DSC"):
+        elif original_name.startswith("_DSC"):
             new_name = f"DSC_20240101_{dsc_counter:03d}{extension}"
             dsc_counter += 1
-        elif original_name.startswith("_MG_") or original_name.startswith("__MG_"):
+        elif original_name.startswith("_MG_"):
             new_name = f"MG_20240101_{mg_counter:03d}{extension}"
             mg_counter += 1
         elif original_name.startswith("_C1A"):
@@ -42,11 +42,12 @@ def rename_77_images():
             new_name = f"4W2B_20240101_{w2b_counter:03d}{extension}"
             w2b_counter += 1
         else:
-            # 숫자로만 시작하는 파일들 (1.jpg, 2.jpg 등)
+            # 숫자로 시작하는 파일들 (1_1.jpg, 10.jpg, 7-흑백 미술.jpg 등)
             if re.match(r'^\d+', original_name):
                 new_name = f"IMG_20240101_{img_counter:03d}{extension}"
                 img_counter += 1
             else:
+                # 기타 파일들
                 new_name = f"IMG_20240101_{img_counter:03d}{extension}"
                 img_counter += 1
         

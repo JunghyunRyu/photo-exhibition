@@ -1,0 +1,63 @@
+```json
+{
+  "portfolio": {
+    "10_images": [
+      "DSC_20240101_003.jpg",
+      "IMG_20240101_005.jpg",
+      "IMG_20240101_011.jpg",
+      "IMG_20240101_007.jpg",
+      "IMG_20240101_013.jpg",
+      "DSC_20240101_008.jpg",
+      "DSC_20240101_006.jpg",
+      "IMG_20240101_002.jpg",
+      "IMG_20240101_009.jpg",
+      "DSC_20240101_002.jpg"
+    ],
+    "15_images": [
+      "DSC_20240101_003.jpg",
+      "IMG_20240101_005.jpg",
+      "IMG_20240101_011.jpg",
+      "IMG_20240101_007.jpg",
+      "IMG_20240101_013.jpg",
+      "DSC_20240101_008.jpg",
+      "DSC_20240101_006.jpg",
+      "IMG_20240101_002.jpg",
+      "IMG_20240101_006.jpg",
+      "IMG_20240101_009.jpg",
+      "IMG_20240101_015.jpg",
+      "DSC_20240101_002.jpg",
+      "DSC_20240101_001.jpg",
+      "DSC_20240101_007.jpg",
+      "IMG_20240101_014.jpg"
+    ],
+    "20_images": [
+      "DSC_20240101_003.jpg",
+      "IMG_20240101_005.jpg",
+      "IMG_20240101_011.jpg",
+      "IMG_20240101_007.jpg",
+      "IMG_20240101_013.jpg",
+      "DSC_20240101_008.jpg",
+      "DSC_20240101_006.jpg",
+      "IMG_20240101_002.jpg",
+      "IMG_20240101_006.jpg",
+      "IMG_20240101_009.jpg",
+      "IMG_20240101_015.jpg",
+      "DSC_20240101_002.jpg",
+      "DSC_20240101_001.jpg",
+      "DSC_20240101_007.jpg",
+      "IMG_20240101_014.jpg",
+      "IMG_20240101_008.jpg",
+      "IMG_20240101_003.jpg",
+      "IMG_20240101_001.jpg",
+      "DSC_20240101_010.jpg",
+      "IMG_20240101_016.jpg"
+    ],
+    "artist_statement_kr": "표면의 진실 - 대화의 진실\n\n우리는 본다고 믿지만, 실은 표면만을 본다. 물과 나무가 만나는 경계에서, 나는 진실이 고정되지 않고 끊임없이 변형되며 대화한다는 것을 목격한다.\n\n수면은 거울이자 렌즈이며 캔버스다. 그곳에서 나무는 자신의 형상을 보내고, 물은 그것을 받아 굴절시키고 왜곡하며 재구성한다. 실재와 반영, 고체와 액체, 정지와 운동—이 모든 대립항들이 표면 위에서 만나 서로를 침범하고 변형시킨다.\n\n나는 카메라를 진실을 재현하는 도구가 아닌, 진실의 불완전성을 증언하는 장치로 사용한다. 물결 하나, 빛의 각도 하나가 달라질 때마다 '진실'은 다른 얼굴을 보여준다. 이 작업은 확정적 답을 제시하지 않는다. 오히려 질문을 증폭시킨다—우리가 보는 것과 존재하는 것 사이의 간극은 얼마나 큰가? 표면은 진실을 드러내는가, 감추는가?\n\n물과 나무의 대화는 무언(無言)의 대화이지만, 그 안에는 존재의 본질에 대한 깊은 성찰이 담겨 있다. 이 시리즈는 '보는 것'에 대한 회의이자, 동시에 '보는 것'의 새로운 가능성에 대한 탐구다.",
+    "artist_statement_en": "Surface Truths - Dialogue Truths\n\nWe believe we see, but we only see surfaces. At the boundary where water meets tree, I witness truth not as fixed, but as constantly transforming and dialoguing.\n\nThe water surface is mirror, lens, and canvas. There, the tree sends its form, and water receives, refracts, distorts, and reconstructs it. Reality and reflection, solid and liquid, stillness and motion—all these oppositions meet on the surface, invading and transforming each other.\n\nI use the camera not as a tool to reproduce truth, but as a device to testify to truth's incompleteness. With each ripple, each angle of light, 'truth' reveals a different face. This work does not offer definitive answers. Rather, it amplifies questions—how vast is the gap between what we see and what exists? Does the surface reveal truth, or conceal it?\n\nThe dialogue between water and tree is wordless, yet contains profound reflection on the essence of existence. This series is both a skepticism of 'seeing' and an exploration of new possibilities in seeing.",
+    "curator_essay_kr": "표면의 진실: 물과 나무가 나누는 존재론적 대화\n\n이 포트폴리오는 자연추상 사진의 고전적 소재인 물과 나무를 다루면서도, 단순한 형식미를 넘어 철학적 질문을 던진다. 작가는 '표면'이라는 물리적 경계를 지각의 한계와 진실의 상대성을 탐구하는 장으로 전환한다.\n\n시리즈의 강점은 일관된 주제 의식과 다양한 시각적 변주의 균형에 있다. DSC_20240101_003과 IMG_20240101_011은 반사와 실재의 이중성을 수직적 구조로 명확히 제시하며 포트폴리오의 개념적 토대를 구축한다. IMG_20240101_005와 IMG_20240101_007은 물결의 왜곡을 극대화하여 추상성을 강화하며, 재현의 불완전성이라는 주제를 시각화한다.\n\n색채 전략도 주목할 만하다. 청록색 계열의 차가운 톤(DSC_20240101_002, IMG_20240101_009)은 사유적 거리를 확보하고, 황금빛 따뜻한 톤(DSC_20240101_006, IMG_20240101_013)은 감각적 몰입을 유도한다. 이 온도 대비는 '대화'라는 주제의 다층성을 효과적으로 전달한다.\n\n그러나 포트폴리오는 완벽하지 않다. 일부 이미지들은 기술적 완성도에서 아쉬움을 남기며(하이라이트 클리핑, 불명확한 초점 전략), 독창성 면에서도 기존 자연추상 사진의 관습을 완전히 넘어서지는 못한다. 특히 나무 실루엣과 물 반사의 조합은 이미 많이 탐구된 방식이다.\n\n그럼에도 이 작업의 가치는 명확하다. 작가는 흔한 소재를 통해 존재론적 질문을 제기하며, 사진이 단순한 재현이 아닌 사유의 도구가 될 수 있음을 증명한다. 기술적 정교함을 보완하고 더욱 과감한 형식 실험을 추가한다면, 이 시리즈는 국제 무대에서도 강력한 메시지를 전달할 수 있을 것이다.",
+    "curator_essay_en": "Surface Truths: An Ontological Dialogue Between Water and Tree\n\nThis portfolio addresses the classical subjects of natural abstract photography—water and tree—yet transcends mere formal beauty to pose philosophical questions. The artist transforms the physical boundary of 'surface' into a field for exploring the limits of perception and the relativity of truth.\n\nThe series' strength lies in the balance between consistent thematic consciousness and diverse visual variations. DSC_20240101_003 and IMG_20240101_011 clearly present the duality of reflection and reality through vertical structures, establishing the conceptual foundation of the portfolio. IMG_20240101_005 and IMG_20240101_007 maximize the distortion of ripples to enhance abstraction, visualizing the theme of representation's incompleteness.\n\nThe color strategy is also noteworthy. Cool cyan tones (DSC_20240101_002, IMG_20240101_009) secure contemplative distance, while warm golden tones (DSC_20240101_006, IMG_20240101_013) induce sensory immersion. This temperature contrast effectively conveys the multilayered nature of 'dialogue.'\n\nHowever, the portfolio is not perfect. Some images leave room for improvement in technical execution (highlight clipping, unclear focus strategy), and in terms of originality, do not completely transcend the conventions of existing natural abstract photography. Particularly, the combination of tree silhouettes and water reflections is an already well-explored approach.\n\nNevertheless, the value of this work is clear. The artist raises ontological questions through common subjects, proving that photography can be a tool for thought rather than mere representation. With refined technical precision and more daring formal experiments, this series could deliver a powerful message on the international stage.",
+    "jury_recommendation_kr": "심사위원장 추천의 글\n\n이 포트폴리오는 자연추상 사진의 본질적 질문—'우리는 무엇을 보는가'—에 정면으로 응답한다. 작가는 물과 나무라는 가장 평범한 소재를 통해, 진실이 고정되지 않고 관계 속에서만 존재한다는 철학적 명제를 설득력 있게 시각화했다.\n\n특히 인상적인 것은 시리즈 전체를 관통하는 개념적 일관성과 그 안에서 펼쳐지는 시각적 변주의 풍부함이다. 작가는 반사, 왜곡, 중첩이라는 세 가지 전략을 통해 '표면'이 단순한 물리적 경계가 아니라, 인식론적이고 존재론적인 경계임을 보여준다. 이는 단순히 아름다운 이미지의 나열이 아니라, 사유의 구조를 가진 진정한 포트폴리오다.\n\n물론 기술적 완성도와 독창성 면에서 보완이 필요하다. 일부 이미지들은 노출 제어와 초점 전략에서 더 정교함을 요구하며, 작가만의 고유한 시각 언어를 더욱 명확히 구축해야 한다. 그러나 이러한 한계는 작업의 근본적 가치를 훼손하지 않는다. 오히려 이 작가가 앞으로 어떻게 성장할 것인가에 대한 기대를 높인다.\n\n이 시리즈는 국제 공모전 출품작으로서 충분한 잠재력을 가지고 있다. 작가가 제안하는 질문들—진실의 상대성, 지각의 한계, 재현의 불완전성—은 보편적이면서도 시의적절하다. 기술적 정교함을 보완하고 더욱 과감한 실험을 추가한다면, 이 작업은 자연추상 사진의 새로운 가능성을 제시하는 중요한 성과가 될 것이다.\n\n추천한다.",
+    "jury_recommendation_en": "Jury Chair's Recommendation\n\nThis portfolio directly addresses the essential question of natural abstract photography—'What do we see?' The artist has persuasively visualized the philosophical proposition that truth is not fixed but exists only in relationships, through the most ordinary subjects: water and tree.\n\nParticularly impressive is the conceptual consistency throughout the series and the richness of visual variations within it. Through three strategies—reflection, distortion, and layering—the artist demonstrates that 'surface' is not merely a physical boundary but an epistemological and ontological one. This is not simply a sequence of beautiful images, but a genuine portfolio with a structure of thought.\n\nOf course, refinement is needed in technical execution and originality. Some images require more precision in exposure control and focus strategy, and the artist must more clearly establish a unique visual language. However, these limitations do not undermine the fundamental value of the work. Rather, they heighten expectations for how this artist will grow.\n\nThis series has sufficient potential as a submission for international competitions. The questions the artist proposes—relativity of truth, limits of perception, incompleteness of representation—are both universal and timely. With refined technical precision and more daring experiments, this work could become an important achievement presenting new possibilities in natural abstract photography.\n\nRecommended."
+  }
+}
+```

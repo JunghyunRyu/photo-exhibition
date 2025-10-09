@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사진별 AI 분석 비교</title>
+    <link rel="stylesheet" href="photo_analysis.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="main-title">AI 모델 분석 비교</h1>
+            <p class="subtitle">사진을 선택하여 각 AI 모델의 분석 결과를 비교하세요</p>
+        </div>
+    </header>
+
+    <!-- 사진 선택 섹션 -->
+    <section class="photo-selection-section">
+        <div class="container">
+            <h2 class="section-title">사진 선택</h2>
+            <div class="photo-grid" id="photoGrid">
+                <!-- 사진 썸네일들이 여기에 동적으로 생성됩니다 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 분석 결과 섹션 -->
+    <section class="analysis-section" id="analysisSection" style="display: none;">
+        <div class="container">
+            <div class="selected-photo-info">
+                <img src="" alt="" id="selectedPhoto" class="selected-photo-image">
+                <div class="photo-details">
+                    <h2 id="selectedPhotoName"></h2>
+                    <p id="selectedPhotoDescription">선택된 사진에 대한 AI 모델별 분석 결과를 확인하세요.</p>
+                </div>
+            </div>
+
+            <!-- 정렬 옵션 -->
+            <div class="sort-options">
+                <label for="sortBy">정렬 기준:</label>
+                <select id="sortBy" class="sort-select">
+                    <option value="prompt-model">프롬프트 → 모델</option>
+                    <option value="model-prompt">모델 → 프롬프트</option>
+                    <option value="score-high">점수 높은 순</option>
+                    <option value="score-low">점수 낮은 순</option>
+                </select>
+            </div>
+
+            <!-- 분석 결과 카드들 -->
+            <div class="analysis-grid" id="analysisGrid">
+                <!-- 선택된 사진에 대한 각 모델의 분석 결과가 여기에 표시됩니다 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 상세 보기 모달 -->
+    <div class="modal" id="detailModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            
+            <div class="modal-body">
+                <!-- 이미지 섹션 -->
+                <div class="modal-image-section">
+                    <img src="" alt="" id="modalImage" class="modal-img">
+                    <div class="modal-meta">
+                        <div class="badge-group">
+                            <span class="badge badge-prompt" id="modalPromptBadge"></span>
+                            <span class="badge badge-model" id="modalModelBadge"></span>
+                        </div>
+                        <h2 id="modalTitle"></h2>
+                        <p id="modalCaption"></p>
+                    </div>
+                </div>
+                
+                <!-- 상세 정보 섹션 -->
+                <div class="modal-info-section">
+                    <!-- 점수 -->
+                    <div class="info-card">
+                        <h3>평가 점수</h3>
+                        <div class="score-total">
+                            <span class="score-label">총점</span>
+                            <span class="score-value" id="modalTotalScore"></span>
+                            <span class="verdict-badge" id="modalVerdict"></span>
+                        </div>
+                        <div class="score-breakdown" id="modalScoreBreakdown"></div>
+                    </div>
+                    
+                    <!-- 근거 -->
+                    <div class="info-card" id="evidenceCard">
+                        <h3>평가 근거</h3>
+                        <div class="evidence-tabs">
+                            <button class="evidence-tab active" data-category="주제">주제</button>
+                            <button class="evidence-tab" data-category="시각언어">시각언어</button>
+                            <button class="evidence-tab" data-category="표현력">표현력</button>
+                            <button class="evidence-tab" data-category="현대성">현대성</button>
+                            <button class="evidence-tab" data-category="표면의진실">표면의진실</button>
+                        </div>
+                        <div class="evidence-content" id="evidenceContent"></div>
+                    </div>
+                    
+                    <!-- 평가 내용 (Gemini v2용) -->
+                    <div class="info-card" id="evaluationCard" style="display: none;">
+                        <h3>평가 내용</h3>
+                        <div class="evaluation-tabs">
+                            <button class="evaluation-tab active" data-category="개념과주제">개념과주제</button>
+                            <button class="evaluation-tab" data-category="미학과구성">미학과구성</button>
+                            <button class="evaluation-tab" data-category="독창성">독창성</button>
+                            <button class="evaluation-tab" data-category="기술완성도">기술완성도</button>
+                        </div>
+                        <div class="evaluation-content" id="evaluationContent"></div>
+                    </div>
+                    
+                    <!-- 개선 사항 -->
+                    <div class="info-card">
+                        <h3>사진가 개선 사항</h3>
+                        <ul id="modalPhotographerTodo" class="todo-list"></ul>
+                    </div>
+                    
+                    <!-- 포토샵 가이드 -->
+                    <div class="info-card" id="psActionsCard">
+                        <h3>포토샵 보정 가이드</h3>
+                        <div class="ps-tabs">
+                            <button class="ps-tab active" data-type="global">전역 보정</button>
+                            <button class="ps-tab" data-type="local">지역 보정</button>
+                        </div>
+                        <div class="ps-content" id="psContent"></div>
+                    </div>
+                    
+                    <!-- 공모전 주의사항 -->
+                    <div class="info-card">
+                        <h3>공모전 주의사항</h3>
+                        <ul id="modalCompetitionFlags" class="flag-list"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 AI 모델 분석 비교 프로젝트</p>
+        </div>
+    </footer>
+
+    <script src="photo_analysis.js"></script>
+</body>
+</html>
