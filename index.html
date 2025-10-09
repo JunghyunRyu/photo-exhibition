@@ -3,137 +3,221 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Father Picture Gallery - 물과 나무의 표면</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>사진 공모전 AI 평가 분석</title>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, transparent 70%);
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(-30px, 30px); }
+        }
+
+        .container {
+            max-width: 700px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 60px;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: none;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 50px;
+            text-decoration: none;
+            color: white;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            max-width: 500px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.1));
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .card:hover::before {
+            opacity: 1;
+        }
+
+        .card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 30px 80px rgba(59, 130, 246, 0.3);
+            border-color: rgba(59, 130, 246, 0.5);
+        }
+
+        .card-icon {
+            font-size: 5rem;
+            margin-bottom: 25px;
+            filter: drop-shadow(0 0 20px rgba(59, 130, 246, 0.5));
+            position: relative;
+            z-index: 1;
+        }
+
+        .card-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card-description {
+            font-size: 1.05rem;
+            color: #cbd5e1;
+            line-height: 1.8;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer {
+            text-align: center;
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            color: white;
+            font-size: 0.8rem;
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-top: 15px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+            position: relative;
+            z-index: 1;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.2rem;
+            }
+
+            .header p {
+                font-size: 1rem;
+            }
+            
+            .card {
+                padding: 40px 30px;
+            }
+
+            .card-icon {
+                font-size: 4rem;
+            }
+
+            .card-title {
+                font-size: 1.5rem;
+            }
+
+            .card-description {
+                font-size: 0.95rem;
+            }
+        }
+    </style>
 </head>
 <body>
-    <header class="header">
-        <div class="container">
-            <h1 class="main-title">Father Picture Gallery</h1>
-            <p class="subtitle">물과 나무의 표면 - 종합 사진 분석 갤러리 (77장)</p>
+    <div class="container">
+        <div class="header">
+            <h1>🎨 사진 공모전 AI 평가 분석</h1>
+            <p>물과 나무의 표면 - AI 모델 비교 분석 대시보드</p>
         </div>
-    </header>
 
-    <!-- 검색 및 필터링 섹션 -->
-    <section class="filter-section">
-        <div class="container">
-            <div class="filter-controls">
-                <div class="search-group">
-                    <input type="text" id="searchInput" class="search-input" placeholder="제목, 캡션, 분석 내용 검색...">
-                    <button id="clearSearch" class="clear-btn" title="검색 초기화">✕</button>
-                </div>
-                
-                <div class="filter-group">
-                    <select id="scoreFilter" class="filter-select">
-                        <option value="all">전체 점수</option>
-                        <option value="high">80점 이상 (추천)</option>
-                        <option value="medium">60-79점 (검토)</option>
-                        <option value="low">60점 미만 (비추천)</option>
-                    </select>
-                    
-                    <select id="typeFilter" class="filter-select">
-                        <option value="all">전체 타입</option>
-                        <option value="4W2B">4W2B 시리즈</option>
-                        <option value="C1A">C1A 시리즈</option>
-                        <option value="DSC">DSC 시리즈</option>
-                        <option value="IMG">IMG 시리즈</option>
-                        <option value="MG">MG 시리즈</option>
-                    </select>
-                    
-                    <select id="sortFilter" class="filter-select">
-                        <option value="default">기본 순서</option>
-                        <option value="score-high">점수 높은 순</option>
-                        <option value="score-low">점수 낮은 순</option>
-                        <option value="name-asc">파일명 오름차순</option>
-                        <option value="name-desc">파일명 내림차순</option>
-                    </select>
-                </div>
-                
-                <div class="filter-actions">
-                    <button id="resetFilters" class="reset-btn">전체 초기화</button>
-                    <div class="result-count">
-                        <span id="resultCount">77</span>개 결과
-                    </div>
-                </div>
-            </div>
+        <div class="cards">
+            <a href="web/comparison.html" class="card">
+                <div class="card-icon">📊</div>
+                <h2 class="card-title">9개 케이스 비교 대시보드</h2>
+                <p class="card-description">
+                    3개 AI Provider × 3개 프롬프트 버전의 종합 비교 분석
+                    <br><br>
+                    레이더 차트, 통계, 상세 분석 포함
+                </p>
+                <span class="badge">대시보드 열기</span>
+            </a>
         </div>
-    </section>
 
-    <main class="main-content">
-        <div class="container">
-            <div class="gallery-grid" id="galleryGrid">
-                <!-- 갤러리 아이템들이 여기에 동적으로 로드됩니다 -->
-            </div>
-        </div>
-    </main>
-
-    <!-- 상세 보기 모달 -->
-    <div class="modal" id="imageModal">
-        <div class="modal-content">
-            <span class="close-btn" id="closeModal">&times;</span>
-            <div class="modal-grid">
-                <div class="modal-image-section">
-                    <img src="" alt="" id="modalImage" class="modal-img">
-                    <div class="image-meta">
-                        <h3 id="modalTitle"></h3>
-                        <p id="modalCaption"></p>
-                    </div>
-                </div>
-                <div class="modal-content-section">
-                    <div class="analysis-content">
-                        <div class="score-section">
-                            <h4>평가 점수</h4>
-                            <div class="score-grid" id="scoreGrid"></div>
-                            <div class="total-score">
-                                <span class="score-label">총점</span>
-                                <span class="score-value" id="totalScore"></span>
-                                <span class="verdict" id="verdict"></span>
-                            </div>
-                        </div>
-                        
-                        <div class="evidence-section">
-                            <h4>분석 내용</h4>
-                            <div class="evidence-tabs">
-                                <button class="tab-btn active" data-tab="subject">주제</button>
-                                <button class="tab-btn" data-tab="visual">시각언어</button>
-                                <button class="tab-btn" data-tab="expression">표현력</button>
-                                <button class="tab-btn" data-tab="modern">현대성</button>
-                                <button class="tab-btn" data-tab="truth">표면의진실</button>
-                            </div>
-                            <div class="evidence-content" id="evidenceContent"></div>
-                        </div>
-
-                        <div class="ps-actions-section">
-                            <h4>포토샵 보정 가이드</h4>
-                            <div class="ps-tabs">
-                                <button class="ps-tab-btn active" data-ps-tab="global">전역 보정</button>
-                                <button class="ps-tab-btn" data-ps-tab="local">지역 보정</button>
-                            </div>
-                            <div class="ps-content" id="psContent"></div>
-                        </div>
-
-                        <div class="photographer-todo-section">
-                            <h4>사진가 개선 사항</h4>
-                            <ul id="photographerTodo"></ul>
-                        </div>
-
-                        <div class="competition-flags-section">
-                            <h4>공모전 주의사항</h4>
-                            <ul id="competitionFlags"></ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="footer">
+            <p>&copy; 2024-2025 사진 공모전 AI 평가 프로젝트</p>
+            <p style="margin-top: 10px; font-size: 0.85rem;">OpenAI · Anthropic · Gemini</p>
         </div>
     </div>
-
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2024 Father Picture Gallery. 사진 분석 프로젝트</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
 </body>
 </html>
